@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0f14" />
+  <meta name="description" content="Sk. Ahasan Habib — Software Engineering student at Daffodil International University, passionate about programming, web development and building practical software solutions." />
+  <meta name="author" content="Sk. Ahasan Habib" />
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:title" content="Sk. Ahasan Habib — Software Engineering Student" />
+  <meta property="og:description" content="Software Engineering student at Daffodil International University | C, Python, Java, Web Development & Databases." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./assets/images/profile.jpg" />
+
+  <title>Sk. Ahasan Habib — Software Engineering Student</title>
+
+  <!-- Favicon: inline SVG monogram -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b0f14'/><text x='50' y='68' font-size='54' font-family='monospace' font-weight='700' text-anchor='middle' fill='%23fbbf24'>H</text></svg>" />
+
+  <!-- Google Fonts: Plus Jakarta Sans + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/style.css" />
+
+  <!-- Set theme before paint to avoid a flash of the wrong theme -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('sah-theme') || 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) { /* default dark stays */ }
+    })();
+  </script>
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#hero" class="brand" aria-label="Sk. Ahasan Habib — home">
+        <span class="brand__mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand__name">Ahasan<span class="brand__dot">.</span></span>
+      </a>
+
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#academics" class="nav__link">Education</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#experience" class="nav__link">Experience</a></li>
+        <li><a href="#achievements" class="nav__link">Achievements</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle light and dark theme" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button id="menuToggle" class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Scroll progress indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__greeting reveal"><span class="wave" aria-hidden="true">👋</span> Hello, I'm</p>
+          <h1 class="hero__name reveal">Sk. Ahasan Habib</h1>
+          <h2 class="hero__role reveal">
+            <span class="hero__role-static" aria-hidden="true">&gt;</span>
+            <span class="type-wrap">
+              <span id="typedText" class="type-text"></span><span class="type-cursor" aria-hidden="true">|</span>
+            </span>
+          </h2>
+          <p class="hero__tagline reveal">
+            A Software Engineering student at Daffodil International University &mdash;
+            passionate about programming, web development, and turning ideas into
+            practical, user-friendly solutions.
+          </p>
+
+          <div class="hero__cta reveal">
+            <a href="#projects" class="btn btn--primary">
+              View Projects
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="https://github.com/ahasanhabib237" class="btn btn--ghost" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.2-3.1-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.82 0c2.22-1.49 3.2-1.18 3.2-1.18.63 1.6.23 2.78.11 3.08.75.81 1.2 1.84 1.2 3.1 0 4.43-2.7 5.41-5.26 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+              GitHub Profile
+            </a>
+            <a href="#contact" class="btn btn--ghost">Contact Me</a>
+          </div>
+
+          <ul class="hero__socials reveal" aria-label="Social links">
+            <li><a href="https://github.com/ahasanhabib237" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.2-3.1-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.82 0c2.22-1.49 3.2-1.18 3.2-1.18.63 1.6.23 2.78.11 3.08.75.81 1.2 1.84 1.2 3.1 0 4.43-2.7 5.41-5.26 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+            </a></li>            <li><a href="https://www.linkedin.com/in/ahasan-habib-183166376" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.64h.05c.53-1 1.82-2.06 3.75-2.06C20.6 8.58 22 10.7 22 14.1V21h-4v-6.1c0-1.45-.03-3.32-2.02-3.32-2.03 0-2.34 1.58-2.34 3.21V21H9z"/></svg>
+            </a></li>            <li><a href="mailto:skahasan1436@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            </a></li>
+          </ul>
+        </div>
+
+        <div class="hero__media reveal">
+          <div class="hero__portrait">
+            <img src="./assets/images/profile.jpg" alt="Portrait of Sk. Ahasan Habib" width="459" height="579" loading="eager" />
+            <span class="hero__ring" aria-hidden="true"></span>
+            <div class="hero__badge hero__badge--top" aria-hidden="true">
+              <span class="dot dot--emerald"></span> Open to work
+            </div>
+            <div class="hero__badge hero__badge--bottom" aria-hidden="true">
+              <code>&lt; C · Python · Web /&gt;</code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="hero__scroll reveal" aria-label="Scroll to About">
+        <span>Scroll</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__index">01</span>
+          <h2 class="section__title">About Me</h2>
+          <p class="section__sub">A quick introduction</p>
+        </header>
+
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p>
+              Hi! I'm a passionate <strong>Software Engineering student at Daffodil
+              International University</strong>, with a strong interest in technology,
+              programming, and problem-solving.
+            </p>
+            <p>
+              I enjoy exploring new technologies, learning programming languages, and
+              building projects that turn ideas into practical solutions. I have basic
+              knowledge of <strong>C, Python, Java, and web development</strong>, and I'm
+              continuously working to improve my technical skills.
+            </p>
+            <p>
+              I'm always curious about how things work and enjoy learning through hands-on
+              projects and real-world challenges. My goal is to become a
+              <strong>skilled software engineer</strong> and create meaningful,
+              user-friendly solutions through technology.
+            </p>
+
+            <ul class="about__highlights">
+              <li><span aria-hidden="true">▹</span> Turning ideas into practical, real-world solutions</li>
+              <li><span aria-hidden="true">▹</span> Hands-on learning through projects &amp; challenges</li>
+              <li><span aria-hidden="true">▹</span> C, Python, Java &amp; web development foundations</li>
+            </ul>
+          </div>
+
+          <aside class="about__stats reveal" aria-label="Quick highlights">
+            <div class="stat">
+              <span class="stat__num" data-count="5" data-suffix="+">0</span>
+              <span class="stat__label">Projects Built</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="14" data-suffix="+">0</span>
+              <span class="stat__label">Technologies &amp; Tools</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="4" data-suffix="">0</span>
+              <span class="stat__label">Core Skill Areas</span>
+            </div>
+            <div class="stat stat--wide">
+              <span class="stat__text">Software Engineering</span>
+              <span class="stat__label">B.Sc. @ Daffodil Int'l University</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__index">02</span>
+          <h2 class="section__title">Technical Skills</h2>
+          <p class="section__sub">Tools and technologies I work with</p>
+        </header>
+
+        <div class="skills__grid">
+          <!-- Programming Languages -->
+          <article class="skill-card reveal">
+            <div class="skill-card__head">
+              <span class="skill-card__icon" aria-hidden="true">&lt;/&gt;</span>
+              <h3>Programming Languages</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill" data-level="80"><span class="skill__name">C</span><span class="skill__bar"><i></i></span></li>
+              <li class="skill" data-level="78"><span class="skill__name">Python</span><span class="skill__bar"><i></i></span></li>
+              <li class="skill" data-level="72"><span class="skill__name">Java</span><span class="skill__bar"><i></i></span></li>
+            </ul>
+          </article>
+
+          <!-- Web Development -->
+          <article class="skill-card reveal">
+            <div class="skill-card__head">
+              <span class="skill-card__icon" aria-hidden="true">{ }</span>
+              <h3>Web Development</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill" data-level="88"><span class="skill__name">HTML</span><span class="skill__bar"><i></i></span></li>
+              <li class="skill" data-level="85"><span class="skill__name">CSS</span><span class="skill__bar"><i></i></span></li>
+              <li class="skill" data-level="78"><span class="skill__name">JavaScript</span><span class="skill__bar"><i></i></span></li>
+            </ul>
+          </article>
+
+          <!-- Database -->
+          <article class="skill-card reveal">
+            <div class="skill-card__head">
+              <span class="skill-card__icon" aria-hidden="true">&#9636;</span>
+              <h3>Database</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill" data-level="80"><span class="skill__name">MySQL</span><span class="skill__bar"><i></i></span></li>
+              <li class="skill" data-level="75"><span class="skill__name">Database Management</span><span class="skill__bar"><i></i></span></li>
+              <li class="skill" data-level="82"><span class="skill__name">SQL Queries</span><span class="skill__bar"><i></i></span></li>
+            </ul>
+          </article>
+
+          <!-- Tools & Technologies -->
+          <article class="skill-card reveal">
+            <div class="skill-card__head">
+              <span class="skill-card__icon" aria-hidden="true">&#9881;</span>
+              <h3>Tools &amp; Technologies</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill" data-level="90"><span class="skill__name">Visual Studio Code</span><span class="skill__bar"><i></i></span></li>
+              <li class="skill" data-level="72"><span class="skill__name">Android Studio</span><span class="skill__bar"><i></i></span></li>
+              <li class="skill" data-level="82"><span class="skill__name">Git &amp; GitHub</span><span class="skill__bar"><i></i></span></li>
+              <li class="skill" data-level="75"><span class="skill__name">XAMPP</span><span class="skill__bar"><i></i></span></li>
+              <li class="skill" data-level="85"><span class="skill__name">Microsoft Office</span><span class="skill__bar"><i></i></span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACADEMICS ============ -->
+    <section class="section" id="academics">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__index">03</span>
+          <h2 class="section__title">Education</h2>
+          <p class="section__sub">My university journey</p>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span class="timeline__period">2025 &ndash; 2029</span>
+                <span class="tag tag--accent">Undergraduate</span>
+                <span class="tag">2nd Year &middot; 6th Semester</span>
+              </div>
+              <h3 class="timeline__title">Daffodil International University (DIU)</h3>
+              <p class="timeline__org">B.Sc. in Software Engineering &middot; Department of Software Engineering</p>
+              <p class="timeline__ids">
+                <span><strong>Student ID:</strong> <code>251-35-237</code></span>
+                <span><strong>Batch / Section:</strong> <code>44-F</code></span>
+              </p>
+              <p class="timeline__detail">
+                <strong>Status:</strong> Undergraduate Student &nbsp;|&nbsp; <strong>2nd Year, 6th Semester</strong>
+              </p>
+              <p class="timeline__coursework">
+                <strong>Focus:</strong> Programming (C, Python, Java), Web Development &amp; Database Systems
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__index">04</span>
+          <h2 class="section__title">Projects</h2>
+          <p class="section__sub">A selection of things I've built</p>
+        </header>
+
+        <div class="filters reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter" data-filter="web" role="tab" aria-selected="false">Web</button>
+          <button class="filter" data-filter="javascript" role="tab" aria-selected="false">JavaScript</button>
+          <button class="filter" data-filter="aiml" role="tab" aria-selected="false">AI / ML</button>
+        </div>
+
+        <div class="projects__grid" id="projectsGrid">
+
+          <!-- Memory Game -->
+          <article class="project reveal" data-category="web javascript">
+            <div class="project__top">
+              <div class="project__icon" aria-hidden="true">🧠</div>
+              <div class="project__links">
+                <a href="https://github.com/ahasanhabib237/memory_game" target="_blank" rel="noopener noreferrer" aria-label="Memory Game source code on GitHub" class="icon-link">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.2-3.1-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.82 0c2.22-1.49 3.2-1.18 3.2-1.18.63 1.6.23 2.78.11 3.08.75.81 1.2 1.84 1.2 3.1 0 4.43-2.7 5.41-5.26 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+                </a>
+                <a href="https://ahasanhabib237.github.io/memory_game/" target="_blank" rel="noopener noreferrer" aria-label="Memory Game live demo" class="icon-link" data-live="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14 21 3"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project__title">Memory Game</h3>
+            <p class="project__desc">
+              An interactive browser-based card-matching memory game with score and move
+              tracking, flip animations, and a responsive board. Built from scratch to
+              practise DOM state management and game logic.
+            </p>
+            <ul class="project__tech">
+              <li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>DOM API</li>
+            </ul>
+            <div class="project__actions">
+              <a href="https://github.com/ahasanhabib237/memory_game" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--ghost">View Code</a>
+              <a href="https://ahasanhabib237.github.io/memory_game/" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--link">Live Demo →</a>
+            </div>
+          </article>
+
+          <!-- Snake Game -->
+          <article class="project reveal" data-category="web javascript">
+            <div class="project__top">
+              <div class="project__icon" aria-hidden="true">🐍</div>
+              <div class="project__links">
+                <a href="https://github.com/ahasanhabib237/Snake-Game" target="_blank" rel="noopener noreferrer" aria-label="Snake Game source code on GitHub" class="icon-link">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.2-3.1-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.82 0c2.22-1.49 3.2-1.18 3.2-1.18.63 1.6.23 2.78.11 3.08.75.81 1.2 1.84 1.2 3.1 0 4.43-2.7 5.41-5.26 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+                </a>
+                <a href="https://ahasanhabib237.github.io/Snake-Game/" target="_blank" rel="noopener noreferrer" aria-label="Snake Game live demo" class="icon-link" data-live="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14 21 3"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project__title">Classic Snake Game</h3>
+            <p class="project__desc">
+              A responsive, grid-based Snake arcade game built in Vanilla JavaScript.
+              Features keyboard and touch controls, progressive speed scaling, and
+              high-score persistence via localStorage.
+            </p>
+            <ul class="project__tech">
+              <li>JavaScript</li><li>Canvas / Grid</li><li>localStorage</li><li>CSS3</li>
+            </ul>
+            <div class="project__actions">
+              <a href="https://github.com/ahasanhabib237/Snake-Game" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--ghost">View Code</a>
+              <a href="https://ahasanhabib237.github.io/Snake-Game/" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--link">Live Demo →</a>
+            </div>
+          </article>
+
+          <!-- Protikar -->
+          <article class="project reveal" data-category="web">
+            <div class="project__top">
+              <div class="project__icon" aria-hidden="true">🏛️</div>
+              <div class="project__links">
+                <a href="https://github.com/ahasanhabib237" target="_blank" rel="noopener noreferrer" aria-label="Protikar source on GitHub" class="icon-link">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.2-3.1-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.82 0c2.22-1.49 3.2-1.18 3.2-1.18.63 1.6.23 2.78.11 3.08.75.81 1.2 1.84 1.2 3.1 0 4.43-2.7 5.41-5.26 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project__title">Civic Grievance Redressal Platform <span class="project__alias">(Protikar)</span></h3>
+            <p class="project__desc">
+              A full-stack web platform for citizen complaints, featuring intelligent
+              complaint routing, SLA tracking, automatic deduplication, and role-based
+              dashboards for citizens, officers, and administrators.
+            </p>
+            <ul class="project__tech">
+              <li>React</li><li>FastAPI</li><li>PostgreSQL</li><li>REST APIs</li>
+            </ul>
+            <div class="project__actions">
+              <a href="https://github.com/ahasanhabib237" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--ghost">View Code</a>
+              <a href="#" class="btn btn--sm btn--link" data-placeholder="true">Live Demo →</a>
+            </div>
+          </article>
+
+          <!-- AI & Runtime Verification -->
+          <article class="project reveal" data-category="aiml">
+            <div class="project__top">
+              <div class="project__icon" aria-hidden="true">🛡️</div>
+              <div class="project__links">
+                <a href="https://github.com/ahasanhabib237" target="_blank" rel="noopener noreferrer" aria-label="AI Safety Gateway source on GitHub" class="icon-link">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.2-3.1-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.82 0c2.22-1.49 3.2-1.18 3.2-1.18.63 1.6.23 2.78.11 3.08.75.81 1.2 1.84 1.2 3.1 0 4.43-2.7 5.41-5.26 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+                </a>
+              </div>
+            </div>
+            <h3 class="project__title">AI &amp; Runtime Verification — Safety Gateway</h3>
+            <p class="project__desc">
+              An academic research project exploring automated runtime verification and AI
+              safety guardrails: an intelligent decision gateway that checks model actions
+              against formal safety properties before they execute.
+            </p>
+            <ul class="project__tech">
+              <li>Python</li><li>PyTorch</li><li>Runtime Verification</li><li>Research</li>
+            </ul>
+            <div class="project__actions">
+              <a href="https://github.com/ahasanhabib237" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--ghost">View Code</a>
+              <a href="#" class="btn btn--sm btn--link" data-placeholder="true">Read More →</a>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="projects__empty" id="projectsEmpty" hidden>No projects in this category yet.</p>
+
+        <div class="projects__more reveal">
+          <a href="https://github.com/ahasanhabib237" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.2-3.1-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.82 0c2.22-1.49 3.2-1.18 3.2-1.18.63 1.6.23 2.78.11 3.08.75.81 1.2 1.84 1.2 3.1 0 4.43-2.7 5.41-5.26 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+            Explore More on GitHub (@ahasanhabib237)
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE & ROLES ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__index">05</span>
+          <h2 class="section__title">Roles &amp; Experience</h2>
+          <p class="section__sub">Responsibilities &amp; contributions</p>
+        </header>
+
+        <div class="exp__grid">
+          <article class="exp-card reveal">
+            <span class="exp-card__period">Academic Projects</span>
+            <h3 class="exp-card__role">Academic Project Lead</h3>
+            <p class="exp-card__org">University Coursework &amp; Capstone Teams</p>
+            <ul class="exp-card__points">
+              <li>Led end-to-end delivery of full-stack and research projects, from requirements to deployment.</li>
+              <li>Designed data models, REST APIs, and component architecture for team projects.</li>
+              <li>Coordinated version control workflows and code reviews across small teams.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card reveal">
+            <span class="exp-card__period">Ongoing</span>
+            <h3 class="exp-card__role">Open-Source Contributor</h3>
+            <p class="exp-card__org">GitHub &middot; @ahasanhabib237</p>
+            <ul class="exp-card__points">
+              <li>Build and maintain personal open-source projects, including browser games and tools.</li>
+              <li>Write clean, documented code with a focus on readability and reuse.</li>
+              <li>Experiment with new frameworks and share learnings through public repositories.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card exp-card--placeholder reveal">
+            <span class="exp-card__period">[Add dates]</span>
+            <h3 class="exp-card__role">[Add Club / Organization Role or Internship if applicable]</h3>
+            <p class="exp-card__org">[Organization / Company Name]</p>
+            <ul class="exp-card__points">
+              <li>[Describe a key responsibility or achievement.]</li>
+              <li>[Describe a measurable result or contribution.]</li>
+              <li>[Add technologies or tools you used.]</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS & ACHIEVEMENTS ============ -->
+    <section class="section section--alt" id="achievements">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__index">06</span>
+          <h2 class="section__title">Certifications &amp; Achievements</h2>
+          <p class="section__sub">Verified credentials &amp; certifications</p>
+        </header>
+
+        <div class="certs__grid">
+
+          <!-- Saylor University — CS301 -->
+          <article class="cert reveal">
+            <div class="cert__head">
+              <span class="cert__logo" aria-hidden="true">🏛️</span>
+              <div class="cert__headings">
+                <span class="cert__issuer">Saylor University &middot; saylor.org</span>
+                <h3 class="cert__title">CS301: Computer Architecture</h3>
+                <span class="cert__type">Certificate of Achievement</span>
+              </div>
+            </div>
+
+            <dl class="cert__meta">
+              <div class="cert__meta-item">
+                <dt>Issued</dt>
+                <dd>April 20, 2026</dd>
+              </div>
+              <div class="cert__meta-item">
+                <dt>Credential ID</dt>
+                <dd>8266608667SH</dd>
+              </div>
+            </dl>
+
+            <ul class="cert__points">
+              <li>48 hours of coursework &middot; 4.8 Continuing Education Units (CEUs)</li>
+              <li>Final grade: <strong>85.42%</strong></li>
+            </ul>
+
+            <div class="cert__verified" title="Verified credential">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              Verified Credential &bull; ID: 8266608667SH
+            </div>
+
+            <div class="cert__actions">
+              <a href="./assets/certificates/saylor-cs301-certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--primary">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+                View Certificate
+              </a>
+              <a href="https://certificates.saylor.org/" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--ghost">
+                Verify
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14 21 3"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Intellipaat Academy — SQL -->
+          <article class="cert reveal">
+            <div class="cert__head">
+              <span class="cert__logo" aria-hidden="true">🗄️</span>
+              <div class="cert__headings">
+                <span class="cert__issuer">Intellipaat Academy</span>
+                <h3 class="cert__title">SQL Certification Course</h3>
+                <span class="cert__type">Certificate of Completion</span>
+              </div>
+            </div>
+
+            <dl class="cert__meta">
+              <div class="cert__meta-item">
+                <dt>Issued</dt>
+                <dd>March 15, 2026</dd>
+              </div>
+              <div class="cert__meta-item">
+                <dt>Credential ID</dt>
+                <dd>31679-619-333747</dd>
+              </div>
+            </dl>
+
+            <ul class="cert__points">
+              <li>Relational database querying &amp; schema design</li>
+              <li>SQL fundamentals &middot; all course requirements completed</li>
+            </ul>
+
+            <div class="cert__verified" title="Verified credential">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              Verified Credential &bull; ID: 31679-619-333747
+            </div>
+
+            <div class="cert__actions">
+              <a href="./assets/certificates/intellipaat-sql-certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn btn--sm btn--primary">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+                View Certificate
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__index">07</span>
+          <h2 class="section__title">Get In Touch</h2>
+          <p class="section__sub">Let's build something together</p>
+        </header>
+
+        <div class="contact__grid">
+          <div class="contact__intro reveal">
+            <p>
+              I'm always open to discussing new projects, research ideas, internships, or
+              collaboration. Whether you have a question or just want to say hi, my inbox
+              is open — I'll do my best to get back to you.
+            </p>
+            <ul class="contact__links">
+              <li>
+                <a href="https://github.com/ahasanhabib237" target="_blank" rel="noopener noreferrer">
+                  <span class="contact__link-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.2-3.1-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.82 0c2.22-1.49 3.2-1.18 3.2-1.18.63 1.6.23 2.78.11 3.08.75.81 1.2 1.84 1.2 3.1 0 4.43-2.7 5.41-5.26 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+                  </span>
+                  <span><strong>GitHub</strong><br>github.com/ahasanhabib237</span>
+                </a>
+              </li>
+              <li>                <a href="mailto:skahasan1436@gmail.com">
+                  <span class="contact__link-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                  </span>
+                  <span><strong>Email</strong><br>skahasan1436@gmail.com</span>
+                </a>
+              </li>
+              <li>                <a href="https://www.linkedin.com/in/ahasan-habib-183166376" target="_blank" rel="noopener noreferrer">
+                  <span class="contact__link-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.64h.05c.53-1 1.82-2.06 3.75-2.06C20.6 8.58 22 10.7 22 14.1V21h-4v-6.1c0-1.45-.03-3.32-2.02-3.32-2.03 0-2.34 1.58-2.34 3.21V21H9z"/></svg>
+                  </span>
+                  <span><strong>LinkedIn</strong><br>linkedin.com/in/ahasan-habib-183166376</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact__form reveal" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" placeholder="Your name" required aria-required="true" />
+              <span class="field__error" data-error-for="name"></span>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required aria-required="true" />
+              <span class="field__error" data-error-for="email"></span>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or idea…" required aria-required="true"></textarea>
+              <span class="field__error" data-error-for="message"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              Send Message
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            </button>
+            <p class="contact__note">This form runs a front-end demo validation only — no message is actually sent.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>Sk. Ahasan Habib</span>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer__socials">
+        <a href="https://github.com/ahasanhabib237" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.2-3.1-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.18a11.1 11.1 0 0 1 5.82 0c2.22-1.49 3.2-1.18 3.2-1.18.63 1.6.23 2.78.11 3.08.75.81 1.2 1.84 1.2 3.1 0 4.43-2.7 5.41-5.26 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/ahasan-habib-183166376" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.64h.05c.53-1 1.82-2.06 3.75-2.06C20.6 8.58 22 10.7 22 14.1V21h-4v-6.1c0-1.45-.03-3.32-2.02-3.32-2.03 0-2.34 1.58-2.34 3.21V21H9z"/></svg>
+        </a>
+      </div>
+      <p class="footer__copy">© <span id="year"></span> Sk. Ahasan Habib. Built with HTML, CSS &amp; Vanilla JS.</p>
+    </div>
+  </footer>
+
+  <!-- Toast container -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Back to top -->
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <!-- ============ PORTFOLIO CHATBOT ============ -->
+  <div class="chatbot" id="chatbot">
+    <button class="chatbot__fab" id="chatbotFab" type="button" aria-label="Open Habib's assistant" aria-expanded="false" aria-controls="chatbotPanel">
+      <span class="chatbot__fab-icon" aria-hidden="true">
+        <svg class="icon-chat" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <svg class="icon-x" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </span>
+      <span class="chatbot__fab-label">Ask Habib's Assistant</span>
+    </button>
+
+    <section class="chatbot__panel" id="chatbotPanel" role="dialog" aria-label="Habib's portfolio assistant" aria-hidden="true">
+      <header class="chatbot__header">
+        <span class="chatbot__avatar" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="3"/><path d="M12 8V4M8 4h8"/><circle cx="9" cy="14" r="1.2" fill="currentColor" stroke="none"/><circle cx="15" cy="14" r="1.2" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <div class="chatbot__ident">
+          <strong>Habib's Assistant</strong>
+          <span class="chatbot__status"><i class="chatbot__dot" aria-hidden="true"></i> Online — ask about my portfolio</span>
+        </div>
+        <button class="chatbot__close" id="chatbotClose" type="button" aria-label="Close chat">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </header>
+
+      <div class="chatbot__body" id="chatbotBody" aria-live="polite"></div>
+
+      <div class="chatbot__chips" id="chatbotChips" aria-label="Quick questions">
+        <button type="button" class="chatbot__chip" data-q="education">Education &amp; Semester</button>
+        <button type="button" class="chatbot__chip" data-q="skills">Technical Skills</button>
+        <button type="button" class="chatbot__chip" data-q="certifications">Certifications</button>
+        <button type="button" class="chatbot__chip" data-q="contact">Contact Info</button>
+      </div>
+
+      <form class="chatbot__input" id="chatbotForm" autocomplete="off">
+        <input type="text" id="chatbotInput" placeholder="Ask me anything…" aria-label="Type your question" />
+        <button type="submit" class="chatbot__send" aria-label="Send message">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+        </button>
+      </form>
+    </section>
+  </div>
+
+  <script src="./js/main.js" defer></script>
+</body>
+</html>
